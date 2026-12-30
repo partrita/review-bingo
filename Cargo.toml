@@ -1,0 +1,18 @@
+[package]
+name = "review-bingo"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.88"
+description = "Generate a bingo card of cliché code review comments. Nothing is reviewed, nothing is fixed. Satire."
+license = "MIT"
+repository = "https://github.com/partrita/review-bingo"
+readme = "README.md"
+keywords = ["cli", "bingo", "code-review", "satire", "terminal"]
+categories = ["command-line-utilities"]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
