@@ -2,6 +2,7 @@
   <h1 align="center">review-bingo</h1>
   <p align="center"><strong>Your PR review, but make it a game.</strong></p>
   <p align="center">
+    <a href="https://crates.io/crates/review-bingo"><img src="https://img.shields.io/crates/v/review-bingo.svg" alt="crates.io"></a>
     <a href="https://img.shields.io/badge/License-MIT-yellow.svg"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
     <a href="https://www.rust-lang.org/"><img src="https://img.shields.io/badge/Rust-1.88%2B-orange.svg" alt="Rust"></a>
     <img src="https://img.shields.io/badge/dependencies-0-brightgreen.svg" alt="Zero dependencies">
@@ -12,6 +13,8 @@
 
 > A CLI that generates a bingo card of cliché code review comments.
 > Zero files are modified, zero reviews are written, zero feelings are hurt.
+
+![demo](demo.gif)
 
 Paste the card into your PR description, then tick a square every time a reviewer says one of these:
 
@@ -39,7 +42,7 @@ seed: 42  •  --seed 42 to replay this card
 ## Quick Start
 
 ```bash
-cargo install --path .
+cargo install review-bingo    # or: cargo install --path .
 
 review-bingo                  # fresh card
 review-bingo --seed 42        # reproducible card

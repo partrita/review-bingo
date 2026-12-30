@@ -1,6 +1,7 @@
 <p align="center">
   <h1 align="center">review-bingo</h1>
   <p align="center"><strong>코드 리뷰를 빙고 게임으로.</strong></p>
+  <p align="center"><a href="https://crates.io/crates/review-bingo"><img src="https://img.shields.io/crates/v/review-bingo.svg" alt="crates.io"></a></p>
 </p>
 
 [English](README.md) | **한국어**
@@ -8,12 +9,14 @@
 > 코드 리뷰 단골 멘트로 빙고판을 만들어주는 CLI.
 > 파일은 하나도 수정하지 않고, 리뷰도 하나도 쓰지 않으며, 기분만 상하지 않습니다.
 
+![demo](demo.gif)
+
 PR 설명에 빙고판을 붙여두고, 리뷰어가 아래 문장들을 말할 때마다 한 칸씩 지워보세요.
 
 ## 빠른 시작
 
 ```bash
-cargo install --path .
+cargo install review-bingo    # 또는: cargo install --path .
 
 review-bingo                  # 새로운 빙고판
 review-bingo --seed 42        # 같은 판 다시 보기
